@@ -1,3 +1,4 @@
 # BraveSongRecorderV3
 
-Renamed project (`com.example.bravesongrecorderv3`) with Brave `MediaSession` monitoring and custom SAF folder selection.
+just install brave on ur phone and open login into sp0tify and click the three dots and enable desktop mode
+
